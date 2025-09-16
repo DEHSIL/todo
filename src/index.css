@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+main{
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+button, input, .my-style{
+  border-radius: 10px;
+  border: solid 1px lightgray;
+  padding: 10px;
+}
+
+.my-list{
+  padding-bottom:30px ;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: auto;
+  grid-gap:  5px;
+}
